@@ -285,6 +285,8 @@ figcaption {
 
 /* citation */
 
+.arxiv { margin-bottom: 0.8rem; }
+
 .bibtex { position: relative; }
 
 .bibtex pre {
